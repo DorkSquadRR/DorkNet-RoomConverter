@@ -1,0 +1,5 @@
+__pycache__/
+converted/
+out/
+rooms.json
+data/

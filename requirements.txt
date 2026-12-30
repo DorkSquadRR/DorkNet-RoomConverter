@@ -1,0 +1,3 @@
+protobuf>=5
+numpy
+UnityPy==1.25.0
